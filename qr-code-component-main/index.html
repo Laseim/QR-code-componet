@@ -1,37 +1,45 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="icon" type="image/png" sizes="32x32"
+    href="./images/favicon-32x32.png">
+
   <title>Frontend Mentor | QR code component</title>
-
- 
 </head>
-<body>
 
-<div class="container">
-  <div class="card"> 
-    <img src="images/image-qr-code.png" alt="">
-    <div class="text">
-      <h2>Improve your front-end skills by building projects</h2>
-      <p>Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
-    </div>
+<body class="bg-slate-300 min-h-screen flex items-center justify-center">
+
+  <!-- Main QR Code Card -->
+  <div class="w-72 bg-white rounded-2xl p-4 text-center shadow-lg">
+
+    <!-- QR Code Image -->
+    <img
+      src="./images/image-qr-code.png"
+      alt="QR code linking to Frontend Mentor"
+      class="w-full rounded-xl"
+    >
+
+    <!-- Heading -->
+    <h1 class="font-bold text-[20px] text-slate-900 mt-5 mb-4 px-2">
+      Improve your front-end skills by building projects
+    </h1>
+
+    <!-- Description -->
+    <p class="text-gray-500 text-sm px-2 mb-5">
+      Scan the QR code to visit Frontend Mentor and take your coding to the next level
+    </p>
+
   </div>
-</div>
 
-
-
-
-    <h1 class="title">
-  
-
-  
+  <!-- Footer -->
   <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Laseim Johnson</a>.
   </footer>
+
 </body>
 </html>
